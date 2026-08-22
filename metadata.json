@@ -1,0 +1,8 @@
+{
+  "name": "عشاق التجارة الإلكترونية بالتطبيق",
+  "description": "أكاديمية عشاق التجارة الإلكترونية بالتطبيق - لتعليم أسرار التجارة الإلكترونية، التصميم، الإعلانات، والذكاء الاصطناعي بالتطبيق العملي المباشر",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
